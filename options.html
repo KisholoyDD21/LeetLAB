@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>LeetLAB Settings</title>
+    <link rel="stylesheet" href="styles/options.css">
+    <script src="options.js" defer></script>
+  </head>
+  <body>
+    <main class="options-shell">
+      <header>
+        <div class="brand-lockup">
+          <img src="icons/icon48.png" width="48" height="48" alt="">
+          <div>
+            <p class="eyebrow">LEETCODE INTERVIEW INTELLIGENCE</p>
+            <h1>LeetLAB settings</h1>
+          </div>
+        </div>
+        <p class="intro">Local-first by default. Dataset refresh is optional and disabled until you enable it.</p>
+      </header>
+      <section class="settings-card practice-card" aria-labelledby="practice-heading">
+        <div class="section-heading">
+          <div>
+            <h2 id="practice-heading">Practice tracker</h2>
+            <p>Your problem statuses are stored locally in this browser profile.</p>
+          </div>
+          <span id="practice-total" class="tracked-total">0 tracked</span>
+        </div>
+        <div class="practice-stats" aria-live="polite">
+          <div class="practice-stat"><strong id="practice-todo">0</strong><span>To do</span></div>
+          <div class="practice-stat"><strong id="practice-review">0</strong><span>Review</span></div>
+          <div class="practice-stat"><strong id="practice-solved">0</strong><span>Solved</span></div>
+        </div>
+        <h3 class="recent-heading">Recently updated</h3>
+        <ul id="practice-recent" class="practice-recent"><li>No tracked problems yet.</li></ul>
+        <div class="button-row practice-actions">
+          <button id="export-practice" type="button" class="secondary" disabled>Export progress</button>
+          <button id="clear-practice" type="button" class="danger" disabled>Clear progress</button>
+        </div>
+        <p id="practice-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="settings-card" aria-labelledby="refresh-heading">
+        <h2 id="refresh-heading">Dataset refresh</h2>
+        <p>Provide a direct JSON file hosted on <code>raw.githubusercontent.com</code>. The extension validates the schema and rejects files larger than 5 MB.</p>
+        <label class="field-label" for="dataset-url">Raw GitHub JSON URL</label>
+        <input id="dataset-url" type="url" maxlength="2048" placeholder="https://raw.githubusercontent.com/owner/repo/branch/dataset.json" autocomplete="url">
+        <label class="toggle-row" for="refresh-enabled">
+          <input id="refresh-enabled" type="checkbox">
+          <span>Enable daily automatic refresh</span>
+        </label>
+        <div class="button-row">
+          <button id="save-settings" type="button">Save settings</button>
+          <button id="refresh-now" type="button" class="secondary">Refresh now</button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">Loading settings…</p>
+        <p id="cache-status" class="status">Checking dataset cache…</p>
+      </section>
+      <footer>LeetLAB does not collect analytics, account credentials, submissions, or browsing history.</footer>
+    </main>
+  </body>
+</html>

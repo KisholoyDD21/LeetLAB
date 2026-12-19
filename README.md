@@ -68,6 +68,14 @@ npm run check
 
 Do not load the repository root; load `dist/`. When updating an existing install, click **Reload** for LeetLAB on the extensions page, then refresh the LeetCode tab.
 
+## Edge installation
+
+LeetLAB loaded in Microsoft Edge's extension manager:
+
+<p align="center">
+  <img src="screenshots/edge-extension.png" alt="LeetLAB enabled in Microsoft Edge" width="850">
+</p>
+
 ## Dataset compiler
 
 ```bash
